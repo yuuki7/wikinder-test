@@ -21,7 +21,7 @@ We currently maintain here a list of third-party AIs that anyone can use for fre
 
 [^1]: Paid computer use: Nov 19, 2026.<sup>[[pr](https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/)]</sup> Free computer use (macOS; US, India, Japan, Korea) & connected folders (macOS/Windows; except EEA, Nigeria, Switzerland, UK): Dec 15, 2026.<sup>[[rn](https://gemini.google/us/release-notes/?hl=en#:~:text=2026.12.15)]</sup>
 
-[^2]: macOS app: Sep 17, 2026.<sup>[[fb](https://www.facebook.com/muse/posts/muse-is-now-available-on-mac-your-personal-agent-can-get-things-done-for-you-dir/122110667109467092/)]</sup> Windows app: Dec 15, 2026.<sup>[[x](https://x.com/alexandr_wang/status/2132880362108051754)]</sup>
+[^2]: App launched (macOS; US): Sep 17, 2026.<sup>[[fb](https://www.facebook.com/muse/posts/muse-is-now-available-on-mac-your-personal-agent-can-get-things-done-for-you-dir/122110667109467092/)]</sup> Windows: Dec 15, 2026.<sup>[[x](https://x.com/alexandr_wang/status/2132880362108051754)]</sup>
 
 [^3]: App: May 13, 2024.<sup>[[pr](https://openai.com/index/gpt-4o-and-more-tools-to-chatgpt-free/)]</sup> Free local I/O (macOS/Windows): Jul 9, 2026.<sup>[[pr](https://openai.com/index/chatgpt-for-your-most-ambitious-work/)]</sup> Linux: Aug 11, 2026.<sup>[[cl](https://learn.chatgpt.com/docs/changelog?type=codex-app)]</sup>
 

@@ -23,6 +23,6 @@ We currently maintain here a list of third-party AIs that anyone can use for fre
 
 [^2]: App launched (macOS; US): Sep 17, 2026.<sup>[[fb](https://www.facebook.com/muse/posts/muse-is-now-available-on-mac-your-personal-agent-can-get-things-done-for-you-dir/122110667109467092/)]</sup> Windows: Dec 15, 2026.<sup>[[x](https://x.com/alexandr_wang/status/2132880362108051754)]</sup>
 
-[^3]: Free local I/O (macOS/Windows): Jul 9, 2026.<sup>[[pr](https://openai.com/index/chatgpt-for-your-most-ambitious-work/)]</sup>
+[^3]: Free local I/O: Jul 9, 2026.<sup>[[pr](https://openai.com/index/chatgpt-for-your-most-ambitious-work/)]</sup>
 
 [^4]: App: Dec 15, 2025.<sup>[[x](https://x.com/opencode/status/2000613474267771323)]</sup>

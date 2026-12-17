@@ -10,9 +10,9 @@ We currently maintain here a list of third-party AIs that anyone can use for fre
 
 ## Free desktop apps
 
-<!-- Free desktop AI apps with free computer use. Dates are in the official source's local time. Sorted by date, newest first. -->
+<!-- Free desktop AI apps with free local I/O. Dates are in the official source's local time. Sorted by date, newest first. -->
 
-| App | Free computer use |
+| App | Free local I/O |
 | --- | --- |
 | [Gemini](https://gemini.google/desktop/) | <time datetime="2026-12-15T00:00:00-08:00">December 15, 2026</time>[^1] |
 | [Muse](https://ai.meta.com/muse/download/) | <time datetime="2026-09-17T00:00:00-07:00">September 17, 2026</time>[^2] |
@@ -27,4 +27,4 @@ We currently maintain here a list of third-party AIs that anyone can use for fre
 
 [^3]: Free computer use (macOS/Windows): Jul 9, 2026.[<sup>[pr]</sup>](https://openai.com/index/chatgpt-for-your-most-ambitious-work/)[<sup>[cl]</sup>](https://learn.chatgpt.com/docs/changelog?type=codex-app)[<sup>[x]</sup>](https://x.com/OpenAI/status/2075274271845404744)
 
-[^4]: App launched with free computer use (macOS/Windows/Linux): Dec 15, 2025.[<sup>[x]</sup>](https://x.com/opencode/status/2000613474267771323)
+[^4]: App launched with free local I/O (macOS/Windows/Linux): Dec 15, 2025.[<sup>[x]</sup>](https://x.com/opencode/status/2000613474267771323)

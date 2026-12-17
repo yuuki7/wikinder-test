@@ -19,6 +19,8 @@ We currently maintain here a list of third-party AIs that anyone can use for fre
 | [ChatGPT](https://chatgpt.com/download/) | <time datetime="2026-07-09T00:00:00-07:00">July 9, 2026</time>[^3] |
 | [OpenCode](https://opencode.ai/desktop) | <time datetime="2025-12-15T00:00:00Z">December 15, 2025</time>[^4] |
 
+## Notes
+
 [^1]: Free computer use (macOS; US, India, Japan, Korea): Dec 15, 2026.[<sup>[rn]</sup>](https://gemini.google/us/release-notes/?hl=en#:~:text=2026.12.15)[<sup>[x]</sup>](https://x.com/GeminiApp/status/2133238511910396355)
 
 [^2]: App launched with free computer use (macOS; US): Sep 17, 2026.[<sup>[fb]</sup>](https://www.facebook.com/muse/posts/muse-is-now-available-on-mac-your-personal-agent-can-get-things-done-for-you-dir/122110667109467092/)[<sup>[x]</sup>](https://x.com/Muse/status/2100714397337264444) Canada,[<sup>[pr]</sup>](https://about.fb.com/news/2026/09/introducing-muse-small-business/) Japan,[<sup>[pr]</sup>](https://about.fb.com/ja/news/2026/10/muse-personal-ai-agent-launches-in-japan/) UK,[<sup>[pr]</sup>](https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/) EU,[<sup>[pr]</sup>](https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/) India:[<sup>[pr]</sup>](https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/) Sep-Dec 2026. Windows: Dec 15, 2026.[<sup>[x]</sup>](https://x.com/finkd/status/2132868314942824880)[<sup>[x]</sup>](https://x.com/alexandr_wang/status/2132880362108051754)

@@ -19,10 +19,10 @@ We currently maintain a list of third-party AIs that anyone can use for free, in
 | [ChatGPT](https://chatgpt.com/download/) | <time datetime="2026-07-09T00:00:00-07:00">July 9, 2026</time>[^3] |
 | [OpenCode](https://opencode.ai/desktop) | <time datetime="2025-12-15T00:00:00Z">December 15, 2025</time>[^4] |
 
-[^1]: [Press release](https://blog.google/innovation-and-ai/products/gemini-app/gemini-app-now-on-mac-os/).
+[^1]: [Release notes](https://gemini.google/pf/release-notes/?hl=en-GB).
 
 [^2]: [Press release](https://ai.meta.com/muse/productivity/).
 
-[^3]: [Press release](https://openai.com/index/hello-gpt-4o/).
+[^3]: [Changelog](https://learn.chatgpt.com/docs/changelog).
 
 [^4]: [Official X post](https://x.com/opencode/status/2000613474267771323).

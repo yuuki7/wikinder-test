@@ -14,10 +14,10 @@ We currently maintain here a list of third-party AIs that anyone can use for fre
 
 | App | Local I/O release date |
 | --- | --- |
-| [Gemini](https://gemini.google/desktop/) | <time datetime="2026-12-15T00:00:00-08:00">Dec 15, 2026</time>[^1] |
-| [Muse](https://ai.meta.com/muse/download/) | <time datetime="2026-09-17T00:00:00-07:00">Sep 17, 2026</time>[^2] |
-| [ChatGPT](https://chatgpt.com/download/) | <time datetime="2026-07-09T00:00:00-07:00">Jul 9, 2026</time>[^3] |
-| [OpenCode](https://opencode.ai/desktop) | <time datetime="2025-12-15T00:00:00Z">Dec 15, 2025</time>[^4] |
+| [Gemini](https://gemini.google/desktop/) | <time datetime="2026-12-15T00:00:00-08:00">December 15, 2026</time>[^1] |
+| [Muse](https://ai.meta.com/muse/download/) | <time datetime="2026-09-17T00:00:00-07:00">September 17, 2026</time>[^2] |
+| [ChatGPT](https://chatgpt.com/download/) | <time datetime="2026-07-09T00:00:00-07:00">July 9, 2026</time>[^3] |
+| [OpenCode](https://opencode.ai/desktop) | <time datetime="2025-12-15T00:00:00Z">December 15, 2025</time>[^4] |
 
 [^1]: App launched: <time datetime="2026-04-15T00:00:00-07:00">Apr 15, 2026</time><sup>[<a href="https://blog.google/innovation-and-ai/products/gemini-app/gemini-app-now-on-mac-os/">pr</a>]</sup>. Spark (later Task), macOS (paid): <time datetime="2026-06-30T00:00:00-07:00">Jun 30, 2026</time><sup>[<a href="https://gemini.google/us/release-notes/?hl=en#:~:text=2026.06.30">rn</a>]</sup>. Computer use, macOS, US (paid): <time datetime="2026-11-19T00:00:00-08:00">Nov 19, 2026</time><sup>[<a href="https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/">pr</a>]</sup>. Free computer use (macOS; US, India, Japan, Korea; English) & connected folders (macOS/Windows; supported regions except EEA, Nigeria, Switzerland, UK): <time datetime="2026-12-15T00:00:00-08:00">Dec 15, 2026</time><sup>[<a href="https://gemini.google/us/release-notes/?hl=en#:~:text=2026.12.15">rn</a>]</sup>.
 

@@ -23,6 +23,6 @@ We currently maintain here a list of third-party AIs that anyone can use for fre
 
 [^2]: App: Sep 17, 2026.<sup>[[fb](https://www.facebook.com/muse/posts/muse-is-now-available-on-mac-your-personal-agent-can-get-things-done-for-you-dir/122110667109467092/)]</sup> UK: Nov 23, 2026.<sup>[[pr](https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/)]</sup> EU: Dec 7, 2026.<sup>[[pr](https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/)]</sup> Windows: Dec 15, 2026.<sup>[[x](https://x.com/alexandr_wang/status/2132880362108051754)]</sup>
 
-[^3]: App: May 13, 2024.<sup>[[pr](https://openai.com/index/gpt-4o-and-more-tools-to-chatgpt-free/)]</sup> Free local I/O (macOS/Windows): Jul 9, 2026.<sup>[[pr](https://openai.com/index/chatgpt-for-your-most-ambitious-work/)]</sup> Linux preview: Aug 11, 2026.<sup>[[cl](https://learn.chatgpt.com/docs/changelog?type=codex-app)]</sup>
+[^3]: App: May 13, 2024.<sup>[[pr](https://openai.com/index/gpt-4o-and-more-tools-to-chatgpt-free/)]</sup> Free local I/O (macOS/Windows): Jul 9, 2026.<sup>[[pr](https://openai.com/index/chatgpt-for-your-most-ambitious-work/)]</sup> Linux: Aug 11, 2026.<sup>[[cl](https://learn.chatgpt.com/docs/changelog?type=codex-app)]</sup>
 
 [^4]: App: Dec 15, 2025.<sup>[[x](https://x.com/opencode/status/2000613474267771323)]</sup>

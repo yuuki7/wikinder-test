@@ -8,11 +8,11 @@ We currently maintain here a list of third-party AIs that anyone can use for fre
 
 -->
 
-## Desktop apps
+## Free desktop apps
 
 <!-- Free desktop AI apps with local file I/O. Dates are in the official source's local time. Sorted by date, newest first. -->
 
-| App | Local I/O release date |
+| App | Free local I/O release date |
 | --- | --- |
 | [Gemini](https://gemini.google/desktop/) | <time datetime="2026-12-15T00:00:00-08:00">December 15, 2026</time>[^1] |
 | [Muse](https://ai.meta.com/muse/download/) | <time datetime="2026-09-17T00:00:00-07:00">September 17, 2026</time>[^2] |

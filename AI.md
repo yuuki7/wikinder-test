@@ -10,7 +10,7 @@ We currently maintain a list of third-party AIs that anyone can use for free, in
 
 ## Desktop apps
 
-<!-- Table of free desktop AI apps with local file read/write; newest first. -->
+<!-- Table of free desktop AI apps with local file read/write. Release date is when free local file access began. Newest first. -->
 
 | App | Release date |
 | --- | --- |

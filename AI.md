@@ -25,4 +25,4 @@ We currently maintain a list of third-party AIs that anyone can use for free, in
 
 [^3]: <time datetime="2024-05-13T00:00:00-07:00">May 13, 2024</time>. [Press release](https://openai.com/index/gpt-4o-and-more-tools-to-chatgpt-free/).
 
-[^4]: [Release](https://github.com/anomalyco/opencode/releases/tag/v1.0.154).
+[^4]: [X post](https://x.com/opencode/status/2000613474267771323).

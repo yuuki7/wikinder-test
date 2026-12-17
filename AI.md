@@ -10,7 +10,7 @@ We currently maintain a list of third-party AIs that anyone can use for free, in
 
 ## Desktop apps
 
-<!-- Table of free desktop AI apps with local file read/write. Release date is when free local file access began, local time. Newest first. -->
+<!-- Free desktop AI apps with local file read/write. Release date is the earliest date verifiable from an official source on which free local file access was available, in that source's time zone. Footnotes give the desktop app release date and its official source; the date is omitted when it is the same as the table date. Newest first. -->
 
 | App | Release date |
 | --- | --- |
@@ -19,10 +19,10 @@ We currently maintain a list of third-party AIs that anyone can use for free, in
 | [ChatGPT](https://chatgpt.com/download/) | <time datetime="2026-07-09T00:00:00-07:00">July 9, 2026</time>[^3] |
 | [OpenCode](https://opencode.ai/desktop) | <time datetime="2025-12-15T00:00:00Z">December 15, 2025</time>[^4] |
 
-[^1]: Desktop app released [April 15, 2026](https://blog.google/innovation-and-ai/products/gemini-app/gemini-app-now-on-mac-os/).
+[^1]: [April 15, 2026](https://blog.google/innovation-and-ai/products/gemini-app/gemini-app-now-on-mac-os/)
 
-[^2]: Desktop app released [September 17, 2026](https://ai.meta.com/muse/productivity/).
+[^2]: [Meta](https://ai.meta.com/muse/productivity/)
 
-[^3]: Desktop app released [May 13, 2024](https://openai.com/index/hello-gpt-4o/).
+[^3]: [May 13, 2024](https://openai.com/index/hello-gpt-4o/)
 
-[^4]: Desktop app released [December 15, 2025](https://x.com/opencode/status/2000613474267771323).
+[^4]: [OpenCode](https://x.com/opencode/status/2000613474267771323)

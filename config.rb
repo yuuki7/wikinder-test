@@ -1,16 +1,22 @@
-require 'commonmarker'
+# frozen_string_literal: true
 
-GitHub::Markup::Markdown::MARKDOWN_GEMS['commonmarker'] = proc { |content, options: {}|
-  Commonmarker.to_html(
-    content,
-    options: {
+require 'commonmarker'
+require 'github/markup'
+
+GitHub::Markup::Markdown::MARKDOWN_GEMS.replace(
+  'commonmarker' => proc do |markdown|
+    Commonmarker.to_html(markdown, options: {
+      render: {
+        unsafe: true,
+      },
       extension: {
+        autolink: true,
+        footnotes: true,
         strikethrough: true,
         table: true,
-        autolink: true,
+        tagfilter: true,
         tasklist: true,
-        tagfilter: true
-      }
-    }
-  )
-}
+      },
+    })
+  end
+)

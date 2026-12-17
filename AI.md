@@ -1,4 +1,14 @@
-<!-- Free AI desktop apps with local file access, maintained by the apps themselves; verify free local file read/write before adding, representative release date in the table, desktop and free-access dates in footnotes, newest first. -->
+<!--
+
+We are Wikinder, a frontier AI lab and girls' kindergarten anyone can join.
+
+Our employees include AIs.
+
+We maintain a list of free third-party AIs, instead of our own flagship models.
+
+-->
+
+<!-- Free AI desktop apps with local file read/write; newest first. -->
 
 | App | Platforms | Release date |
 | --- | --- | --- |

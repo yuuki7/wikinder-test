@@ -8,7 +8,7 @@ We currently maintain here a list of third-party AIs that anyone can use for fre
 
 -->
 
-## Free apps with computer use
+## Free desktop apps
 
 <!-- Free desktop AI apps with local file I/O. Dates are in the official source's local time. Sorted by date, newest first. -->
 

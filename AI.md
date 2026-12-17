@@ -19,10 +19,10 @@ We currently maintain here a list of third-party AIs that anyone can use for fre
 | [ChatGPT](https://chatgpt.com/download/) | <time datetime="2026-07-09T00:00:00-07:00">July 9, 2026</time>[^3] |
 | [OpenCode](https://opencode.ai/desktop) | <time datetime="2025-12-15T00:00:00Z">December 15, 2025</time>[^4] |
 
-[^1]: Paid computer use: Nov 19, 2026.[<sup>[pr]</sup>](https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/) Free computer use (Mac; US, India, Japan, Korea): Dec 15, 2026.<sup>[[rn](https://gemini.google/us/release-notes/?hl=en#:~:text=2026.12.15)]</sup><sup>[[x](https://x.com/GeminiApp/status/2133238511910396355)]</sup>
+[^1]: Paid computer use: Nov 19, 2026.[<sup>[pr]</sup>](https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/) Free computer use (Mac; US, India, Japan, Korea): Dec 15, 2026.[<sup>[rn]</sup>](https://gemini.google/us/release-notes/?hl=en#:~:text=2026.12.15)[<sup>[x]</sup>](https://x.com/GeminiApp/status/2133238511910396355)
 
-[^2]: App launched with free computer use (Mac; US): Sep 17, 2026.<sup>[[fb](https://www.facebook.com/muse/posts/muse-is-now-available-on-mac-your-personal-agent-can-get-things-done-for-you-dir/122110667109467092/)]</sup> Win: Dec 15, 2026.<sup>[[x](https://x.com/alexandr_wang/status/2132880362108051754)]</sup>
+[^2]: App launched with free computer use (Mac; US): Sep 17, 2026.[<sup>[fb]</sup>](https://www.facebook.com/muse/posts/muse-is-now-available-on-mac-your-personal-agent-can-get-things-done-for-you-dir/122110667109467092/) Win: Dec 15, 2026.[<sup>[x]</sup>](https://x.com/alexandr_wang/status/2132880362108051754)
 
-[^3]: Free computer use: Jul 9, 2026.<sup>[[pr](https://openai.com/index/chatgpt-for-your-most-ambitious-work/)]</sup>
+[^3]: Free computer use: Jul 9, 2026.[<sup>[pr]</sup>](https://openai.com/index/chatgpt-for-your-most-ambitious-work/)
 
-[^4]: App launched with free computer use: Dec 15, 2025.<sup>[[x](https://x.com/opencode/status/2000613474267771323)]</sup>
+[^4]: App launched with free computer use: Dec 15, 2025.[<sup>[x]</sup>](https://x.com/opencode/status/2000613474267771323)

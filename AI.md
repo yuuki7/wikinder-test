@@ -1,3 +1,5 @@
+<!-- Free AI desktop apps with local file access, maintained by the apps themselves; verify free local file read/write before adding, representative release date in the table, desktop and free-access dates in footnotes, newest first. -->
+
 | App | Platforms | Release date |
 | --- | --- | --- |
 | [Muse](https://muse.ai/) | Windows, macOS, iOS, Android | September 8, 2026 [^1] |

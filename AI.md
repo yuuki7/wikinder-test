@@ -25,4 +25,4 @@ We currently maintain here a list of third-party AIs that anyone can use for fre
 
 [^3]: App: May 13, 2024.<sup>[<a href="https://openai.com/index/gpt-4o-and-more-tools-to-chatgpt-free/">pr</a>]</sup> Free local I/O (macOS/Windows, global): Jul 9, 2026.<sup>[<a href="https://openai.com/index/chatgpt-for-your-most-ambitious-work/">pr</a>]</sup> Linux preview: Aug 11, 2026.<sup>[<a href="https://learn.chatgpt.com/docs/changelog?type=codex-app">cl</a>]</sup>
 
-[^4]: [X post](https://x.com/opencode/status/2000613474267771323).
+[^4]: App: Dec 15, 2025.<sup>[X post](https://x.com/opencode/status/2000613474267771323)</sup>

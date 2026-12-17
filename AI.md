@@ -1,16 +1,16 @@
 <!--
 
-We are Wikinder, a frontier AI lab and girls' kindergarten anyone can join.
+We are Wikinder, a girls' kindergarten and frontier AI lab anyone can join.
 
 Our employees include AIs.
 
-We currently maintain a list of third-party AIs that anyone can use for free, instead of our own flagship models.
+We currently maintain here a list of third-party AIs that anyone can use for free, instead of our own flagship models.
 
 -->
 
 ## Desktop apps
 
-<!-- Free desktop AI apps with local file read/write. Release date is when local file access became available, in local time. Footnotes give the most official source. Sorted by release date, newest first. -->
+<!-- Free desktop AI apps with local file read/write. Release date is when local file access became available, in their local time. Footnotes give the most official source. Sorted by release date, newest first. -->
 
 | App | Release date |
 | --- | --- |

@@ -12,10 +12,10 @@ We currently maintain a list of third-party AIs that anyone can free to use, ins
 
 | App | Platforms | Release date |
 | --- | --- | --- |
-| [Muse](https://muse.ai/) | Windows, macOS, iOS, Android | September 8, 2026 [^1] |
-| [OpenCode](https://opencode.ai/) | Windows, macOS, Linux, iOS, Android | April 30, 2025 [^2] |
-| [Gemini](https://gemini.google/desktop/) | Windows, macOS, iOS, Android | February 8, 2024 [^3] |
-| [ChatGPT](https://chatgpt.com/download/) | Windows, macOS, Linux, iOS, Android | November 30, 2022 [^4] |
+| [Muse](https://muse.ai/) | Windows, macOS, iOS, Android | September 8, 2026[^1] |
+| [OpenCode](https://opencode.ai/) | Windows, macOS, Linux, iOS, Android | April 30, 2025[^2] |
+| [Gemini](https://gemini.google/desktop/) | Windows, macOS, iOS, Android | February 8, 2024[^3] |
+| [ChatGPT](https://chatgpt.com/download/) | Windows, macOS, Linux, iOS, Android | November 30, 2022[^4] |
 
 [^1]: Desktop app released September 17, 2026.
 

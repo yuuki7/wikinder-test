@@ -25,4 +25,4 @@ We currently maintain here a list of third-party AIs that anyone can use for fre
 
 [^3]: Free local I/O: Jul 9, 2026.<sup>[[pr](https://openai.com/index/chatgpt-for-your-most-ambitious-work/)]</sup>
 
-[^4]: App: Dec 15, 2025.<sup>[[x](https://x.com/opencode/status/2000613474267771323)]</sup>
+[^4]: App launched: Dec 15, 2025.<sup>[[x](https://x.com/opencode/status/2000613474267771323)]</sup>

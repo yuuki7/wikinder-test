@@ -10,7 +10,7 @@ We currently maintain a list of third-party AIs that anyone can use for free, in
 
 ## Desktop apps
 
-<!-- Free desktop AI apps with local file read/write. Release date is the earliest date verifiable from an official source on which free local file access was available, in that source's time zone. Footnotes give the desktop app release date and its official source; the date is omitted when it is the same as the table date. Newest first. -->
+<!-- Free desktop AI apps with local file read/write. Release date is the earliest date verifiable from an official source on which free local file access was available, in that source's time zone. Footnotes give the desktop app release date and its official source as a permalink; the date is omitted when it is the same as the table date. Newest first. -->
 
 | App | Release date |
 | --- | --- |

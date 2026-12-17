@@ -21,9 +21,9 @@ We currently maintain here a list of third-party AIs that anyone can use for fre
 
 ## Notes
 
-[^1]: Free computer use (macOS; US, India, Japan, Korea): Dec 15, 2026.[<sup>[rn]</sup>](https://gemini.google/us/release-notes/?hl=en#:~:text=2026.12.15)[<sup>[x]</sup>](https://x.com/GeminiApp/status/2133238511910396355)
+[^1]: Free computer use (macOS): Dec 15, 2026.[<sup>[rn]</sup>](https://gemini.google/us/release-notes/?hl=en#:~:text=2026.12.15)[<sup>[x]</sup>](https://x.com/GeminiApp/status/2133238511910396355)
 
-[^2]: App launched with free computer use (macOS; US): Sep 17, 2026.[<sup>[x]</sup>](https://x.com/Muse/status/2100714397337264444) Windows: Dec 15, 2026.[<sup>[x]</sup>](https://x.com/Muse/status/2132871658432233952)
+[^2]: App launched with free computer use (macOS): Sep 17, 2026.[<sup>[x]</sup>](https://x.com/Muse/status/2100714397337264444) Windows: Dec 15, 2026.[<sup>[x]</sup>](https://x.com/Muse/status/2132871658432233952)
 
 [^3]: Free computer use (macOS/Windows): Jul 9, 2026.[<sup>[pr]</sup>](https://openai.com/index/chatgpt-for-your-most-ambitious-work/)[<sup>[cl]</sup>](https://learn.chatgpt.com/docs/changelog?type=codex-app#codex-2026-07-09-app)[<sup>[x]</sup>](https://x.com/OpenAI/status/2075274276849226204)
 

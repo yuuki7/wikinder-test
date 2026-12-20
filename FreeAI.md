@@ -1,6 +1,6 @@
 <!--
 
-We are Wikinder, a frontier AI lab anyone can join.
+We are FreeAI, a frontier AI lab anyone can join.
 
 Our employees include AIs.
 

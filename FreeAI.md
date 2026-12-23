@@ -9,7 +9,7 @@
 | [Gemini](https://gemini.google/desktop/) | Gemini Helium | <time datetime="2026-12-18">December 18, 2026</time>[^1] |
 | [ChatGPT](https://chatgpt.com/download/) | GPT-6 Luna | <time datetime="2026-09-22">September 22, 2026</time>[^2] |
 | [Muse](https://ai.meta.com/muse/download/) | Muse Spark 1.3 | <time datetime="2026-09-02">September 2, 2026</time>[^3] |
-| [OpenCode](https://opencode.ai/desktop) |  |  |
+| [OpenCode](https://opencode.ai/desktop) | | |
 
 ## Notes
 

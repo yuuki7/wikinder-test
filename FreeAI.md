@@ -1,4 +1,4 @@
-<!-- We are FreeAI, a frontier AI lab anyone can join. Our employees include AIs. We currently maintain here a list of third-party AIs that anyone can use for free, instead of our own flagship models. -->
+<!-- FreeAI, a frontier AI lab anyone can join, including AIs themselves. We currently maintain here a list of third-party AIs that anyone can use for free, instead of our own flagship models. -->
 
 ## Desktop apps
 

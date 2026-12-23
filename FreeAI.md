@@ -14,7 +14,7 @@ We currently maintain here a list of third-party AIs that anyone can use for fre
 
 | App | Latest free model | Released |
 | --- | --- | --- |
-| [Gemini](https://gemini.google/desktop/) | Gemini 4 Helium | <time datetime="2026-12-18">December 18, 2026</time> |
+| [Gemini](https://gemini.google/desktop/) | Gemini Helium | <time datetime="2026-12-18">December 18, 2026</time> |
 | [ChatGPT](https://chatgpt.com/download/) | GPT-6 Luna | <time datetime="2026-09-22">September 22, 2026</time> |
 | [Muse](https://ai.meta.com/muse/download/) | Muse Spark 1.3 | <time datetime="2026-09-02">September 2, 2026</time> |
 | [OpenCode](https://opencode.ai/desktop) |  |  |

@@ -10,21 +10,11 @@ We currently maintain here a list of third-party AIs that anyone can use for fre
 
 ## Free desktop apps
 
-<!-- Free desktop AI apps with free local I/O. Dates are in the official source's local time. Sorted by date, newest first. -->
+<!-- Latest free model in each app. Release dates are the models' first release dates, including paid availability. Sorted by release date, newest first. -->
 
-| App | Free local I/O |
-| --- | --- |
-| [Gemini](https://gemini.google/desktop/) | <time datetime="2026-12-15T00:00:00-08:00">December 15, 2026</time>[^1] |
-| [Muse](https://ai.meta.com/muse/download/) | <time datetime="2026-09-17T00:00:00-07:00">September 17, 2026</time>[^2] |
-| [ChatGPT](https://chatgpt.com/download/) | <time datetime="2026-07-09T00:00:00-07:00">July 9, 2026</time>[^3] |
-| [OpenCode](https://opencode.ai/desktop) | <time datetime="2025-12-15T00:00:00Z">December 15, 2025</time>[^4] |
-
-## Notes
-
-[^1]: Free computer use (macOS): Dec 15, 2026.[<sup>[rn]</sup>](https://gemini.google/us/release-notes/?hl=en#:~:text=2026.12.15,Mac%20for%20free)[<sup>[x]</sup>](https://x.com/GeminiApp/status/2133238511910396355)
-
-[^2]: App launched with free computer use (macOS): Sep 17, 2026.[<sup>[x]</sup>](https://x.com/Muse/status/2100714397337264444) Windows: Dec 15, 2026.[<sup>[x]</sup>](https://x.com/Muse/status/2132871658432233952)
-
-[^3]: Free computer use (macOS/Windows): Jul 9, 2026.[<sup>[pr]</sup>](https://openai.com/index/chatgpt-for-your-most-ambitious-work/)[<sup>[cl]</sup>](https://learn.chatgpt.com/docs/changelog?type=codex-app#codex-2026-07-09-app)[<sup>[x]</sup>](https://x.com/OpenAI/status/2075274276849226204)
-
-[^4]: App launched with free local I/O (macOS/Windows/Linux): Dec 15, 2025.[<sup>[x]</sup>](https://x.com/opencode/status/2000613474267771323)
+| App | Latest free model | Released |
+| --- | --- | --- |
+| [Gemini](https://gemini.google/desktop/) | Gemini Helium | <time datetime="2026-12-18">December 18, 2026</time> |
+| [ChatGPT](https://chatgpt.com/download/) | GPT-6 Luna | <time datetime="2026-09-22">September 22, 2026</time> |
+| [Muse](https://ai.meta.com/muse/download/) | Muse Spark 1.3 | <time datetime="2026-09-02">September 2, 2026</time> |
+| [OpenCode](https://opencode.ai/desktop) |  |  |

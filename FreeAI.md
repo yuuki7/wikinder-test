@@ -12,7 +12,7 @@ We currently maintain here a list of third-party AIs that anyone can use for fre
 
 <!-- Latest free model in each app. Release dates are the models' first release dates, including paid availability. Sorted by release date, newest first. -->
 
-| App | Latest free model | Released |
+| App | Latest free model | Release date |
 | --- | --- | --- |
 | [Gemini](https://gemini.google/desktop/) | Gemini Helium | <time datetime="2026-12-18">December 18, 2026</time> |
 | [ChatGPT](https://chatgpt.com/download/) | GPT-6 Luna | <time datetime="2026-09-22">September 22, 2026</time> |

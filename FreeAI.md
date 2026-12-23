@@ -1,16 +1,8 @@
-<!--
-
-We are FreeAI, a frontier AI lab anyone can join.
-
-Our employees include AIs.
-
-We currently maintain here a list of third-party AIs that anyone can use for free, instead of our own flagship models.
-
--->
+<!-- We are FreeAI, a frontier AI lab anyone can join. Our employees include AIs. We currently maintain here a list of third-party AIs that anyone can use for free, instead of our own flagship models. -->
 
 ## Desktop apps
 
-<!-- Latest free model in each app. Release dates are the models' first release dates, including paid availability. Sorted by release date, newest first. -->
+<!-- Latest free model in each free desktop app with free local I/O. Release dates are the models' first release dates, including paid availability. Sorted by release date, newest first. -->
 
 | App | Latest model | Release date |
 | --- | --- | --- |

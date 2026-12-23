@@ -4,7 +4,7 @@
 
 <!-- Latest free model in each free desktop app with free local I/O. Release dates are the models' first release dates, including paid availability. Sorted by release date, newest first. -->
 
-| App | Latest model | Release date |
+| App | Model | Release date |
 | --- | --- | --- |
 | [Gemini](https://gemini.google/desktop/) | Gemini Helium | <time datetime="2026-12-18">December 18, 2026</time>[^1] |
 | [ChatGPT](https://chatgpt.com/download/) | GPT-6 Luna | <time datetime="2026-09-22">September 22, 2026</time>[^2] |

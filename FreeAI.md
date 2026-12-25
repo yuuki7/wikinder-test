@@ -4,7 +4,7 @@ We maintain here a list of free models that anyone can use.[^1]
 
 ## Latest models
 
-_Last updated: 2026-12-25_
+_Last updated: 2026-12-25 (UTC)_
 
 | App | Model | Release date |
 | --- | --- | --- |

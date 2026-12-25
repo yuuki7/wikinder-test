@@ -6,8 +6,6 @@ We maintain here a list of free models that anyone can use.[^1]
 
 _Last updated: 2026-12-25_
 
-<!-- Table of latest free models available in a free desktop app with free local I/O. Release dates are the models' release dates (including paid availability) in the official source's local time. Sorted by release date, newest first. -->
-
 | App | Model | Release date |
 | --- | --- | --- |
 | Gemini | Gemini Helium | 2026-12-18[^2] |
@@ -17,7 +15,7 @@ _Last updated: 2026-12-25_
 
 ## Notes
 
-[^1]: Only the latest free models available in a free desktop app with free local I/O are listed.
+[^1]: Listed only the latest free models available in a free desktop app with free local I/O. Release dates are the models' release dates (including paid availability) in the official source's local time. Sorted by release date, newest first.
 
 [^2]: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
 

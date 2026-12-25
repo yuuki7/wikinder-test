@@ -6,13 +6,13 @@ We maintain here a list of free AIs that anyone can use.
 
 <!-- Free desktop apps with free models and free local I/O. Release dates are the models' release dates, including paid availability, in the official source's local time. Sorted by release date, newest first. -->
 
-_Last updated: December 25, 2026_
+_Last updated: 2026-12-25_
 
 | App | Model | Release date |
 | --- | --- | --- |
-| Gemini | Gemini Helium | December 18, 2026[^1] |
-| ChatGPT | GPT-6 Luna | September 22, 2026[^2] |
-| Muse | Muse Spark 1.3[^3] | September 2, 2026[^4] |
+| Gemini | Gemini Helium | 2026-12-18[^1] |
+| ChatGPT | GPT-6 Luna | 2026-09-22[^2] |
+| Muse | Muse Spark 1.3[^3] | 2026-09-02[^4] |
 | OpenCode | | |
 
 ## Notes

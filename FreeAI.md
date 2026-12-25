@@ -27,4 +27,4 @@ _Last updated: 2026-12-25 (UTC)_
 
 [^6]: https://research.meta.ai/blog/introducing-muse-spark-1-3
 
-[^7]: Artificial Analysis Intelligence Index v5.1.1, highest effort. https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index
+[^7]: https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index

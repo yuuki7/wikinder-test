@@ -12,7 +12,7 @@ _Last updated: December 25, 2026_
 | --- | --- | --- |
 | Gemini | Gemini Helium | December 18, 2026[^1] |
 | ChatGPT | GPT-6 Luna | September 22, 2026[^2] |
-| Muse | Muse Spark 1.3 (assumed)[^4] | September 2, 2026[^3] |
+| Muse | Muse Spark 1.3[^4] | September 2, 2026[^3] |
 | OpenCode | | |
 
 [^1]: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/

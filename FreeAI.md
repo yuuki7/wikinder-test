@@ -16,8 +16,8 @@ _Last updated: Dec 25, 2026 (UTC)_
 
 | Provider | Model | Release date | AAII[^2] |
 | --- | --- | --- | --- |
-| OC | Hy4.1 flash[^9] | Dec 24, 2026[^10] | |
-| OC | Muse Ember 1.1[^9] | Dec 8, 2026[^11] | 37 |
+| OpenCode | Hy4.1 flash[^9] | Dec 24, 2026[^10] | |
+| OpenCode | Muse Ember 1.1[^9] | Dec 8, 2026[^11] | 37 |
 
 ## Notes
 

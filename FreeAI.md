@@ -6,7 +6,7 @@ We maintain here a list of free models that anyone can use.[^1]
 
 _Last updated: Dec 25, 2026 (UTC)_
 
-| App | Model | Release date | AAII[^2] |
+| App | Model | Date | AAII[^2] |
 | --- | --- | --- | --- |
 | Gemini | Gemini Helium[^3] | Dec 18, 2026[^4] | 55 |
 | ChatGPT | GPT-6 Luna[^5] | Sep 22, 2026[^6] | 24 |
@@ -14,7 +14,7 @@ _Last updated: Dec 25, 2026 (UTC)_
 
 ### OpenCode
 
-| Provider | Model | Release date | AAII[^2] |
+| Provider | Model | Date | AAII[^2] |
 | --- | --- | --- | --- |
 | OpenCode | Hy4.1 flash[^9] | Dec 24, 2026[^10] | |
 | OpenCode | Muse Ember 1.1[^9] | Dec 8, 2026[^11] | 37 |

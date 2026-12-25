@@ -21,5 +21,4 @@ _Last updated: December 25, 2026_
 
 [^3]: https://research.meta.ai/blog/introducing-muse-spark-1-3
 
-[^4]: https://research.meta.ai/static/muse-spark-1-3-evaluation-report
-    https://muse.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse
+[^4]: No direct source states that Muse Spark 1.3 is available in the free Muse app; this is inferred from https://research.meta.ai/static/muse-spark-1-3-evaluation-report and https://muse.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse

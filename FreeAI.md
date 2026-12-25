@@ -2,7 +2,7 @@ FreeAI is a frontier AI lab that anyone can join.
 
 We maintain here a list of latest models that anyone can use for free.[^1]
 
-## Latest models
+## Latest free models
 
 _Last updated: Dec 25, 2026 (UTC)_
 

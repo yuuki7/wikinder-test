@@ -17,7 +17,7 @@ _Last updated: 2026-12-25 (UTC)_
 
 [^1]: Exclusively the free models available in a free macOS app with local I/O. Release dates include paid releases and are in the official source's local time. Newest first.
 
-[^2]: https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index
+[^2]: https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index#artificial-analysis-intelligence-index-score-chart
 
 [^3]: https://hy.tencent.ai/model/hy-model/update-log#hy41-flash
 

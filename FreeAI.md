@@ -11,7 +11,7 @@ _Last updated: 2026-12-25 (UTC)_
 | OpenCode | Hy4.1 flash Free | 2026-12-24[^3] | |
 | Gemini | Gemini Helium | 2026-12-18[^4] | 55 |
 | ChatGPT | GPT-6 Luna | 2026-09-22[^5] | 24 |
-| Muse | Muse Spark 1.3[^6] | 2026-09-02[^7] | 37 |
+| Muse | Muse Spark 1.3[^6] | 2026-09-02[^7] | |
 
 ## Notes
 

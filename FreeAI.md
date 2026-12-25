@@ -6,12 +6,12 @@ We maintain here a list of free models that anyone can use.[^1]
 
 _Last updated: 2026-12-25 (UTC)_
 
-| App | Model | Release date |
-| --- | --- | --- |
-| OpenCode | Hy4.1 flash Free | 2026-12-24[^2] |
-| Gemini | Gemini Helium | 2026-12-18[^3] |
-| ChatGPT | GPT-6 Luna | 2026-09-22[^4] |
-| Muse | Muse Spark 1.3[^5] | 2026-09-02[^6] |
+| App | Model | Release date | AAII[^7] |
+| --- | --- | --- | --- |
+| OpenCode | Hy4.1 flash Free | 2026-12-24[^2] | |
+| Gemini | Gemini Helium | 2026-12-18[^3] | 55 |
+| ChatGPT | GPT-6 Luna | 2026-09-22[^4] | 24 |
+| Muse | Muse Spark 1.3[^5] | 2026-09-02[^6] | 37 |
 
 ## Notes
 
@@ -26,3 +26,5 @@ _Last updated: 2026-12-25 (UTC)_
 [^5]: No direct source states the exact version of the Spark model available in the free plan. Indirect sources: "Driving the web browser to achieve the user's goal is something the Muse Spark 1.3 model is particularly good at"[<sup>[blog]</sup>](https://muse.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse) and "Variants of Muse Spark 1.3 power a variety of deployments, including the Meta API and Muse".[<sup>[research]</sup>](https://research.meta.ai/static/muse-spark-1-3-evaluation-report)
 
 [^6]: https://research.meta.ai/blog/introducing-muse-spark-1-3
+
+[^7]: Artificial Analysis Intelligence Index v5.1.1, highest effort. https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index

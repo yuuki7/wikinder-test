@@ -8,11 +8,11 @@ _Last updated: Dec 25, 2026 (UTC)_
 
 | App | Model | Release date | AAII[^2] |
 | --- | --- | --- | --- |
-| OpenCode | Hy4.1 flash | Dec 24, 2026[^3] | |
-| OpenCode | Muse Ember 1.1 | Dec 8, 2026[^4] | 37 |
-| Gemini | Gemini Helium | Dec 18, 2026[^5] | 55 |
-| ChatGPT | GPT-6 Luna | Sep 22, 2026[^6] | 24 |
-| Muse | Muse Spark 1.3[^7] | Sep 2, 2026[^8] | |
+| OpenCode | Hy4.1 flash[^3] | Dec 24, 2026[^4] | |
+| OpenCode | Muse Ember 1.1[^3] | Dec 8, 2026[^5] | 37 |
+| Gemini | Gemini Helium[^6] | Dec 18, 2026[^7] | 55 |
+| ChatGPT | GPT-6 Luna[^8] | Sep 22, 2026[^9] | 24 |
+| Muse | Muse Spark 1.3[^10] | Sep 2, 2026[^11] | |
 
 ## Notes
 
@@ -20,14 +20,20 @@ _Last updated: Dec 25, 2026 (UTC)_
 
 [^2]: https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index#artificial-analysis-intelligence-index-score-chart
 
-[^3]: https://hy.tencent.ai/model/hy-model/update-log#hy41-flash
+[^3]: https://opencode.ai/inference/openai/v1/models
 
-[^4]: https://research.meta.ai/blog/muse-ember-1-1
+[^4]: https://hy.tencent.ai/model/hy-model/update-log#hy41-flash
 
-[^5]: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
+[^5]: https://research.meta.ai/blog/muse-ember-1-1
 
-[^6]: https://openai.com/index/introducing-gpt-6-sol-and-luna/
+[^6]: https://support.google.com/gemini/answer/18648722?hl=en
 
-[^7]: No direct source states the exact version of the Spark model available in the free plan. Indirect sources: "Driving the web browser to achieve the user's goal is something the Muse Spark 1.3 model is particularly good at"[<sup>[blog]</sup>](https://muse.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse) and "Variants of Muse Spark 1.3 power a variety of deployments, including the Meta API and Muse".[<sup>[research]</sup>](https://research.meta.ai/static/muse-spark-1-3-evaluation-report)
+[^7]: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
 
-[^8]: https://research.meta.ai/blog/introducing-muse-spark-1-3
+[^8]: https://help.openai.com/en/articles/20001354-choosing-a-model-in-chatgpt
+
+[^9]: https://openai.com/index/introducing-gpt-6-sol-and-luna/
+
+[^10]: No direct source states the exact version of the Spark model available in the free plan. Indirect sources: "Driving the web browser to achieve the user's goal is something the Muse Spark 1.3 model is particularly good at"[<sup>[blog]</sup>](https://muse.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse) and "Variants of Muse Spark 1.3 power a variety of deployments, including the Meta API and Muse".[<sup>[research]</sup>](https://research.meta.ai/static/muse-spark-1-3-evaluation-report)
+
+[^11]: https://research.meta.ai/blog/introducing-muse-spark-1-3

@@ -1,6 +1,6 @@
 FreeAI is a frontier AI lab that anyone can join.
 
-We maintain here a list of free AIs that anyone can use.
+We maintain here a list of free models that anyone can use.
 
 ## Desktop apps
 

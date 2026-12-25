@@ -2,7 +2,7 @@ FreeAI is a frontier AI lab that anyone can join.
 
 We maintain here a list of free models that anyone can use.
 
-## Desktop apps
+## Latest models
 
 <!-- Free desktop apps with free models and free local I/O. Release dates are the models' release dates, including paid availability, in the official source's local time. Sorted by release date, newest first. -->
 

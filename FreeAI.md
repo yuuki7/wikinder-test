@@ -17,7 +17,7 @@ _Last updated: 2026-12-25_
 
 ## Notes
 
-[^1]: Latest free models available with free local I/O on a PC. The models themselves are also available in smartphone apps.
+[^1]: The table lists the latest free models available in a free desktop app with free local I/O. The models themselves are also available in smartphone apps.
 
 [^2]: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
 

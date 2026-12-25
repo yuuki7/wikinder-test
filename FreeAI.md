@@ -19,6 +19,6 @@ _Last updated: December 25, 2026_
 
 [^2]: https://openai.com/index/introducing-gpt-6-sol-and-luna/
 
-[^3]: No direct source states that Muse Spark 1.3 is available in the free Muse app; this is inferred from "Variants of Muse Spark 1.3 power Meta services including Meta API and Muse." ([Muse Spark 1.3 Evaluation Report](https://research.meta.ai/static/muse-spark-1-3-evaluation-report)) and "Driving the web browser to achieve the user's goal is something the Muse Spark 1.3 model is particularly good at." ([How We Built Safety Into Muse](https://muse.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse))
+[^3]: No direct source states that Muse Spark 1.3 is available in the free Muse app; this is inferred from "Variants of Muse Spark 1.3 power Meta services including Meta API and Muse."<sup>[[research]](https://research.meta.ai/static/muse-spark-1-3-evaluation-report)</sup> and "Driving the web browser to achieve the user's goal is something the Muse Spark 1.3 model is particularly good at."<sup>[[blog]](https://muse.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse)</sup>
 
 [^4]: https://research.meta.ai/blog/introducing-muse-spark-1-3

@@ -4,15 +4,15 @@ We maintain here a list of free models that anyone can use.[^1]
 
 ## Latest models
 
-_Last updated: December 25, 2026 (UTC)_
+_Last updated: Dec 25, 2026 (UTC)_
 
 | App | Model | Release date | AAII[^2] |
 | --- | --- | --- | --- |
-| OpenCode | Hy4.1 flash | December 24, 2026[^3] | |
-| OpenCode | Muse Ember 1.1 | December 8, 2026[^4] | 37 |
-| Gemini | Gemini Helium | December 18, 2026[^5] | 55 |
-| ChatGPT | GPT-6 Luna | September 22, 2026[^6] | 24 |
-| Muse | Muse Spark 1.3[^7] | September 2, 2026[^8] | |
+| OpenCode | Hy4.1 flash | Dec 24, 2026[^3] | |
+| OpenCode | Muse Ember 1.1 | Dec 8, 2026[^4] | 37 |
+| Gemini | Gemini Helium | Dec 18, 2026[^5] | 55 |
+| ChatGPT | GPT-6 Luna | Sep 22, 2026[^6] | 24 |
+| Muse | Muse Spark 1.3[^7] | Sep 2, 2026[^8] | |
 
 ## Notes
 

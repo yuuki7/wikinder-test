@@ -17,8 +17,8 @@ _Last updated: December 25, 2026_
 
 ## Notes
 
-[^1]: [<sup>[pr]</sup>](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
+[^1]: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
 
-[^2]: [<sup>[pr]</sup>](https://openai.com/index/introducing-gpt-6-sol-and-luna/)
+[^2]: https://openai.com/index/introducing-gpt-6-sol-and-luna/
 
-[^3]: [<sup>[pr]</sup>](https://research.meta.ai/blog/introducing-muse-spark-1-3)
+[^3]: https://research.meta.ai/blog/introducing-muse-spark-1-3

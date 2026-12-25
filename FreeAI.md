@@ -8,15 +8,15 @@ _Last updated: 2026-12-25 (UTC)_
 
 | App | Model | Release date | AAII[^2] |
 | --- | --- | --- | --- |
-| OpenCode | Hy4.1 flash Free | 2026-12-24[^3] | |
-| OpenCode | Muse Ember 1.1 Free | 2026-12-08[^4] | 37 |
+| OpenCode | Hy4.1 flash | 2026-12-24[^3] | |
+| OpenCode | Muse Ember 1.1 | 2026-12-08[^4] | 37 |
 | Gemini | Gemini Helium | 2026-12-18[^5] | 55 |
 | ChatGPT | GPT-6 Luna | 2026-09-22[^6] | 24 |
 | Muse | Muse Spark 1.3[^7] | 2026-09-02[^8] | |
 
 ## Notes
 
-[^1]: Exclusively the free models available in a free macOS app with local I/O. Release dates include paid releases and are in the official source's local time. Newest first.
+[^1]: Exclusively the free models available in a free macOS app with local I/O. Release dates include paid releases and are in the official source's local time. Newest first, grouped by app.
 
 [^2]: https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index#artificial-analysis-intelligence-index-score-chart
 

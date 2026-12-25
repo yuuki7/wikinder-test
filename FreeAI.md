@@ -17,7 +17,7 @@ _Last updated: 2026-12-25_
 
 ## Notes
 
-[^1]: The table lists only the latest free models available in a free desktop app with free local I/O.
+[^1]: Only the latest free models available in a free desktop app with free local I/O.
 
 [^2]: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
 

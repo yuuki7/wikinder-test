@@ -21,6 +21,6 @@ _Last updated: December 25, 2026_
 
 [^2]: https://openai.com/index/introducing-gpt-6-sol-and-luna/
 
-[^3]: No direct source states the exact version of the Spark model available in the free plan; this is inferred from official sources: "Driving the web browser to achieve the user's goal is something the Muse Spark 1.3 model is particularly good at"[<sup>[blog]</sup>](https://muse.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse) and "Variants of Muse Spark 1.3 power Meta services including Meta API and Muse".[<sup>[research]</sup>](https://research.meta.ai/static/muse-spark-1-3-evaluation-report)
+[^3]: No direct source states the exact version of the Spark model available in the free plan; this is inferred from official sources: "Driving the web browser to achieve the user's goal is something the Muse Spark 1.3 model is particularly good at"[<sup>[blog]</sup>](https://muse.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse) and "[v]ariants of Muse Spark 1.3 power Meta services including Meta API and Muse".[<sup>[research]</sup>](https://research.meta.ai/static/muse-spark-1-3-evaluation-report)
 
 [^4]: https://research.meta.ai/blog/introducing-muse-spark-1-3

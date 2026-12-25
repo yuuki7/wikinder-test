@@ -4,7 +4,7 @@ We maintain here a list of free AIs that anyone can use.
 
 ## Desktop apps
 
-<!-- Latest free model in each free desktop app with free local I/O. Release dates are the models' first release dates, including paid availability, in the official source's local time. Sorted by release date, newest first. -->
+<!-- Free desktop apps with free models and free local I/O. Release dates are the models' release dates, including paid availability, in the official source's local time. Sorted by release date, newest first. -->
 
 _Last updated: December 25, 2026_
 

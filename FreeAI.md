@@ -9,8 +9,8 @@ _Last updated: 2026-12-25 (UTC)_
 | App | Model | Release date | AAII[^2] |
 | --- | --- | --- | --- |
 | OpenCode | Hy4.1 flash Free | 2026-12-24[^3] | |
-| Gemini | Gemini Helium | 2026-12-18[^4] | 55 |
-| OpenCode | Muse Ember 1.1 Free | 2026-12-08[^5] | 37 |
+| OpenCode | Muse Ember 1.1 Free | 2026-12-08[^4] | 37 |
+| Gemini | Gemini Helium | 2026-12-18[^5] | 55 |
 | ChatGPT | GPT-6 Luna | 2026-09-22[^6] | 24 |
 | Muse | Muse Spark 1.3[^7] | 2026-09-02[^8] | |
 
@@ -22,9 +22,9 @@ _Last updated: 2026-12-25 (UTC)_
 
 [^3]: https://hy.tencent.ai/model/hy-model/update-log#hy41-flash
 
-[^4]: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
+[^4]: https://research.meta.ai/blog/muse-ember-1-1
 
-[^5]: https://research.meta.ai/blog/muse-ember-1-1
+[^5]: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
 
 [^6]: https://openai.com/index/introducing-gpt-6-sol-and-luna/
 

@@ -1,4 +1,4 @@
-FreeAI is a frontier AI lab that anyone can join, including AIs themselves.
+FreeAI is a frontier AI lab that anyone can join.
 
 We maintain here a list of third-party AIs that anyone can use for free.
 

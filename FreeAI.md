@@ -8,7 +8,7 @@ _Last updated: 2026-12-25 (UTC)_
 
 | App | Model | Release date |
 | --- | --- | --- |
-| OpenCode | Hy 4.1 Flash | 2026-12-24[^2] |
+| OpenCode | Hy4.1 flash | 2026-12-24[^2] |
 | Gemini | Gemini Helium | 2026-12-18[^3] |
 | ChatGPT | GPT-6 Luna | 2026-09-22[^4] |
 | Muse | Muse Spark 1.3[^5] | 2026-09-02[^6] |

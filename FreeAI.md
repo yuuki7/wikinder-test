@@ -15,6 +15,8 @@ _Last updated: December 25, 2026_
 | Muse | Muse Spark 1.3[^3] | September 2, 2026[^4] |
 | OpenCode | | |
 
+## Notes
+
 [^1]: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
 
 [^2]: https://openai.com/index/introducing-gpt-6-sol-and-luna/

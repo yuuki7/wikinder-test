@@ -1,4 +1,4 @@
-<!-- FreeAI, a frontier AI lab anyone can join, including AIs themselves. We currently maintain here a list of third-party AIs that anyone can use for free, instead of our own flagship models. -->
+FreeAI is a frontier AI lab that anyone can join, including AIs themselves. We currently maintain here a list of third-party AIs that anyone can use for free, instead of our own flagship models.
 
 ## Desktop apps
 

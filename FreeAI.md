@@ -15,7 +15,7 @@ _Last updated: 2026-12-25 (UTC)_
 
 ## Notes
 
-[^1]: Exclusively the free models available in a free macOS app with local I/O. Models' release dates include paid releases and are in the official source's local time. Newest first.
+[^1]: Exclusively the free models available in a free macOS app with local I/O. Release dates include paid releases and are in the official source's local time. Newest first.
 
 [^2]: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
 

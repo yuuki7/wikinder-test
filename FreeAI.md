@@ -4,9 +4,9 @@ We maintain here a list of free models that anyone can use.
 
 ## Latest models
 
-<!-- Free desktop apps with free models and free local I/O. Release dates are the models' release dates, including paid availability, in the official source's local time. Sorted by release date, newest first. -->
-
 _Last updated: 2026-12-25_
+
+<!-- Table of latest free models available in a free desktop app with free local I/O. Release dates are the models' release dates (including paid availability) in the official source's local time. Sorted by release date, newest first. -->
 
 | App | Model | Release date |
 | --- | --- | --- |
